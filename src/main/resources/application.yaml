@@ -1,0 +1,14 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: market-api
+  profiles:
+    active: simulator
+
+# Configuración personalizada para Hazelcast
+hazelcast:
+  client:
+    cluster-name: market-cluster
+    address: 127.0.0.1:5701
