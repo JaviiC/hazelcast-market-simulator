@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/quotes/c7691183-46a9-4f8d-9453-7bb8bc20d5b3"
+method: GET
+body:
+  type: json
+  content: ""
+order: 522

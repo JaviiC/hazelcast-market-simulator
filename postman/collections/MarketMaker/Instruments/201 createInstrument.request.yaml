@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/instruments"
+method: POST
+body:
+  type: json
+  content: "{{spanishBond}}"
+order: 1000

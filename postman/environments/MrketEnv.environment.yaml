@@ -1,0 +1,4 @@
+name: MrketEnv
+values:
+  - key: baseUrl
+    value: ''

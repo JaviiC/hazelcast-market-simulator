@@ -1,0 +1,15 @@
+name: Hazelcast-Simulator
+values:
+  - key: baseUrl
+    value: ''
+  - key: status-report
+    value: ''
+  - key: spInstrumentIsin
+    value: ''
+  - key: requestId
+    value: ''
+  - key: instrumentIsin
+    value: ''
+  - key: quoteId
+    value: ''
+color: 0

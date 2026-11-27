@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/market"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"instrumentIsin\": {{spInstrumentIsin}},\r
+
+    \    \"midPrice\": \"100.00\",\r
+
+    \    \"spread\": \"0.20\",\r
+
+    \    \"available\": true\r
+
+    }"
+order: 1000

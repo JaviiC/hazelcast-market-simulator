@@ -1,0 +1,18 @@
+$kind: http-request
+name: 200/412 sendStatusReport
+url: "{{baseUrl}}/simulator/{{status-report}}"
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"quoteId\": \"{{quoteId}}\",\r
+
+    \  \"requestId\": \"{{requestId}}\",\r
+
+    \  \"instrumentIsin\": \"{{instrumentIsin}}\",\r
+
+    \  \"status\": \"EXECUTED\"\r
+
+    }\r\n"
+order: 5000

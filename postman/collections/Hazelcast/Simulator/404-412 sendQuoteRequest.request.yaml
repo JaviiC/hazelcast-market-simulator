@@ -1,0 +1,12 @@
+$kind: http-request
+name: 404/412 sendQuoteRequest
+url: "{{baseUrl}}/simulator"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"instrumentIsin\": \"fantasyIsin\"\r
+
+    }"
+order: 3000

@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/quotes/active"
+method: GET
+body:
+  type: json
+  content: "{{spanishBond}}"
+order: 2000

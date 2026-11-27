@@ -1,0 +1,17 @@
+name: MarketMakerEnv
+values:
+  - key: baseUrl
+    value: ''
+  - key: spInstrumentIsin
+    value: ''
+  - key: spanishBond
+    value: ''
+  - key: germanBond
+    value: ''
+  - key: requestId
+    value: ''
+  - key: instrumentIsin
+    value: ''
+  - key: quoteId
+    value: ''
+color: 120

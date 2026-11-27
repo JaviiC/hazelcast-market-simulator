@@ -1,0 +1,5 @@
+$kind: http-request
+name: 200/412 disconnectMarket
+url: "{{baseUrl}}/market/disconnect"
+method: PUT
+order: 2000
